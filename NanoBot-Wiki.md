@@ -1,1 +1,0 @@
-View the NanoBot documentation [here](http://bot.nanomotion.xyz/docs).
